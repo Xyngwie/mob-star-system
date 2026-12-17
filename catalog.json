@@ -1,0 +1,1307 @@
+[
+  {
+    "id": "MOB-001",
+    "source_no": 1,
+    "name_ja": "ジョン・ドゥ",
+    "original_name": "John Doe",
+    "region": "アメリカ・英語圏",
+    "gender_note": "男性",
+    "category": "法廷・身元不明",
+    "source_note": "身元不明の男性・法廷の匿名当事者の代表",
+    "images": {
+      "portrait": "actors/MOB-001/portrait.webp",
+      "profile": "actors/MOB-001/profile.webp",
+      "full": "actors/MOB-001/full.webp"
+    }
+  },
+  {
+    "id": "MOB-002",
+    "source_no": 2,
+    "name_ja": "ジェーン・ドゥ",
+    "original_name": "Jane Doe",
+    "region": "アメリカ・英語圏",
+    "gender_note": "女性",
+    "category": "法廷・身元不明",
+    "source_note": "身元不明の女性・匿名希望の仮名",
+    "images": {
+      "portrait": "actors/MOB-002/portrait.webp",
+      "profile": "actors/MOB-002/profile.webp",
+      "full": "actors/MOB-002/full.webp"
+    }
+  },
+  {
+    "id": "MOB-003",
+    "source_no": 3,
+    "name_ja": "リチャード・ロウ",
+    "original_name": "Richard Roe",
+    "region": "イギリス・英語圏",
+    "gender_note": "男性",
+    "category": "法廷・身元不明",
+    "source_note": "中世イングランド法でジョン・ドゥの相手方となる仮の当事者",
+    "images": {
+      "portrait": "actors/MOB-003/portrait.webp",
+      "profile": "actors/MOB-003/profile.webp",
+      "full": "actors/MOB-003/full.webp"
+    }
+  },
+  {
+    "id": "MOB-004",
+    "source_no": 4,
+    "name_ja": "ジョン・ロウ",
+    "original_name": "John Roe",
+    "region": "アメリカ・英語圏",
+    "gender_note": "男性",
+    "category": "法廷・身元不明",
+    "source_note": "裁判で匿名を保つための男性仮名",
+    "images": {
+      "portrait": "actors/MOB-004/portrait.webp",
+      "profile": "actors/MOB-004/profile.webp",
+      "full": "actors/MOB-004/full.webp"
+    }
+  },
+  {
+    "id": "MOB-005",
+    "source_no": 5,
+    "name_ja": "ジェーン・ロウ",
+    "original_name": "Jane Roe",
+    "region": "アメリカ・英語圏",
+    "gender_note": "女性",
+    "category": "法廷・身元不明",
+    "source_note": "裁判で匿名を保つための女性仮名（ロー対ウェイド事件など）",
+    "images": {
+      "portrait": "actors/MOB-005/portrait.webp",
+      "profile": "actors/MOB-005/profile.webp",
+      "full": "actors/MOB-005/full.webp"
+    }
+  },
+  {
+    "id": "MOB-006",
+    "source_no": 6,
+    "name_ja": "ベビー・ドゥ",
+    "original_name": "Baby Doe",
+    "region": "アメリカ",
+    "gender_note": "乳児（性別不詳）",
+    "category": "法廷・身元不明",
+    "source_note": "身元不明の乳児・匿名扱いの新生児",
+    "images": {
+      "portrait": "actors/MOB-006/portrait.webp",
+      "profile": "actors/MOB-006/profile.webp",
+      "full": "actors/MOB-006/full.webp"
+    }
+  },
+  {
+    "id": "MOB-007",
+    "source_no": 7,
+    "name_ja": "アショク・クマール",
+    "original_name": "Ashok Kumar",
+    "region": "インド",
+    "gender_note": "男性",
+    "category": "法廷・身元不明",
+    "source_note": "インドの法制度における身元不明・正体不明の相手方の仮名",
+    "images": {
+      "portrait": "actors/MOB-007/portrait.webp",
+      "profile": "actors/MOB-007/profile.webp",
+      "full": "actors/MOB-007/full.webp"
+    }
+  },
+  {
+    "id": "MOB-008",
+    "source_no": 8,
+    "name_ja": "N.N.（エヌ・エヌ）",
+    "original_name": "Nomen Nescio",
+    "region": "ヨーロッパ（ラテン語圏）",
+    "gender_note": "不詳",
+    "category": "法廷・身元不明",
+    "source_note": "ラテン語で「名前を知らない」を意味する氏名不詳枠",
+    "images": {
+      "portrait": "actors/MOB-008/portrait.webp",
+      "profile": "actors/MOB-008/profile.webp",
+      "full": "actors/MOB-008/full.webp"
+    }
+  },
+  {
+    "id": "MOB-009",
+    "source_no": 9,
+    "name_ja": "トミー・アトキンス",
+    "original_name": "Tommy Atkins",
+    "region": "イギリス",
+    "gender_note": "男性",
+    "category": "軍隊",
+    "source_note": "イギリス軍の「ごく普通の兵士」の代名詞（兵士手帳の記入例由来）",
+    "images": {
+      "portrait": "actors/MOB-009/portrait.webp",
+      "profile": "actors/MOB-009/profile.webp",
+      "full": "actors/MOB-009/full.webp"
+    }
+  },
+  {
+    "id": "MOB-010",
+    "source_no": 10,
+    "name_ja": "ジョディ",
+    "original_name": "Jody",
+    "region": "アメリカ",
+    "gender_note": "男性",
+    "category": "軍隊",
+    "source_note": "米軍スラングで派兵中に地元で恋人や妻を寝取る架空の男",
+    "images": {
+      "portrait": "actors/MOB-010/portrait.webp",
+      "profile": "actors/MOB-010/profile.webp",
+      "full": "actors/MOB-010/full.webp"
+    }
+  },
+  {
+    "id": "MOB-011",
+    "source_no": 11,
+    "name_ja": "山田太郎",
+    "original_name": "Yamada Taro",
+    "region": "日本",
+    "gender_note": "男性",
+    "category": "各国の一般人",
+    "source_note": "日本の書類記入例・架空人物の代表",
+    "images": {
+      "portrait": "actors/MOB-011/portrait.webp",
+      "profile": "actors/MOB-011/profile.webp",
+      "full": "actors/MOB-011/full.webp"
+    }
+  },
+  {
+    "id": "MOB-012",
+    "source_no": 12,
+    "name_ja": "山田花子",
+    "original_name": "Yamada Hanako",
+    "region": "日本",
+    "gender_note": "女性",
+    "category": "各国の一般人",
+    "source_note": "山田太郎と対になる女性版の定番",
+    "images": {
+      "portrait": "actors/MOB-012/portrait.webp",
+      "profile": "actors/MOB-012/profile.webp",
+      "full": "actors/MOB-012/full.webp"
+    }
+  },
+  {
+    "id": "MOB-013",
+    "source_no": 13,
+    "name_ja": "名無しの権兵衛",
+    "original_name": "Nanashi no Gonbei",
+    "region": "日本",
+    "gender_note": "男性",
+    "category": "各国の一般人",
+    "source_note": "江戸期以前から使われる身元不明・名無し人物の定番",
+    "images": {
+      "portrait": "actors/MOB-013/portrait.webp",
+      "profile": "actors/MOB-013/profile.webp",
+      "full": "actors/MOB-013/full.webp"
+    }
+  },
+  {
+    "id": "MOB-014",
+    "source_no": 14,
+    "name_ja": "国税太郎",
+    "original_name": "Kokuzei Taro",
+    "region": "日本",
+    "gender_note": "男性",
+    "category": "各国の一般人",
+    "source_note": "公的書類の見本で使われる「制度名＋太郎」系の代表",
+    "images": {
+      "portrait": "actors/MOB-014/portrait.webp",
+      "profile": "actors/MOB-014/profile.webp",
+      "full": "actors/MOB-014/full.webp"
+    }
+  },
+  {
+    "id": "MOB-015",
+    "source_no": 15,
+    "name_ja": "東京太郎",
+    "original_name": "Tokyo Taro",
+    "region": "日本",
+    "gender_note": "男性",
+    "category": "各国の一般人",
+    "source_note": "書類見本で使われる「地名＋太郎」系の代表",
+    "images": {
+      "portrait": "actors/MOB-015/portrait.webp",
+      "profile": "actors/MOB-015/profile.webp",
+      "full": "actors/MOB-015/full.webp"
+    }
+  },
+  {
+    "id": "MOB-016",
+    "source_no": 16,
+    "name_ja": "八っつぁん",
+    "original_name": "Hattsan",
+    "region": "日本",
+    "gender_note": "男性",
+    "category": "各国の一般人",
+    "source_note": "落語に登場する江戸の気さくな庶民（長屋の住人）",
+    "images": {
+      "portrait": "actors/MOB-016/portrait.webp",
+      "profile": "actors/MOB-016/profile.webp",
+      "full": "actors/MOB-016/full.webp"
+    }
+  },
+  {
+    "id": "MOB-017",
+    "source_no": 17,
+    "name_ja": "熊さん",
+    "original_name": "Kumasan",
+    "region": "日本",
+    "gender_note": "男性",
+    "category": "各国の一般人",
+    "source_note": "落語に登場する江戸の威勢のいい庶民（八っつぁんの相棒的存在）",
+    "images": {
+      "portrait": "actors/MOB-017/portrait.webp",
+      "profile": "actors/MOB-017/profile.webp",
+      "full": "actors/MOB-017/full.webp"
+    }
+  },
+  {
+    "id": "MOB-018",
+    "source_no": 18,
+    "name_ja": "与太郎",
+    "original_name": "Yotaro",
+    "region": "日本",
+    "gender_note": "男性",
+    "category": "各国の一般人",
+    "source_note": "落語に登場する愛嬌のあるおっちょこちょいな若者",
+    "images": {
+      "portrait": "actors/MOB-018/portrait.webp",
+      "profile": "actors/MOB-018/profile.webp",
+      "full": "actors/MOB-018/full.webp"
+    }
+  },
+  {
+    "id": "MOB-019",
+    "source_no": 19,
+    "name_ja": "ジョン・スミス",
+    "original_name": "John Smith",
+    "region": "イギリス・アメリカ（英語圏）",
+    "gender_note": "男性",
+    "category": "各国の一般人",
+    "source_note": "英語圏でありふれた普通の男性名の代表",
+    "images": {
+      "portrait": "actors/MOB-019/portrait.webp",
+      "profile": "actors/MOB-019/profile.webp",
+      "full": "actors/MOB-019/full.webp"
+    }
+  },
+  {
+    "id": "MOB-020",
+    "source_no": 20,
+    "name_ja": "メアリー・スミス",
+    "original_name": "Mary Smith",
+    "region": "イギリス・アメリカ（英語圏）",
+    "gender_note": "女性",
+    "category": "各国の一般人",
+    "source_note": "英語圏でありふれた普通の女性名の代表",
+    "images": {
+      "portrait": "actors/MOB-020/portrait.webp",
+      "profile": "actors/MOB-020/profile.webp",
+      "full": "actors/MOB-020/full.webp"
+    }
+  },
+  {
+    "id": "MOB-021",
+    "source_no": 21,
+    "name_ja": "ジョン・Q・パブリック",
+    "original_name": "John Q. Public",
+    "region": "アメリカ",
+    "gender_note": "男性",
+    "category": "各国の一般人",
+    "source_note": "平均的な一般市民・世論の代表",
+    "images": {
+      "portrait": "actors/MOB-021/portrait.webp",
+      "profile": "actors/MOB-021/profile.webp",
+      "full": "actors/MOB-021/full.webp"
+    }
+  },
+  {
+    "id": "MOB-022",
+    "source_no": 22,
+    "name_ja": "アベレージ・ジョー",
+    "original_name": "Average Joe",
+    "region": "アメリカ",
+    "gender_note": "男性",
+    "category": "各国の一般人",
+    "source_note": "ごく普通の一般男性・平均的なアメリカ人",
+    "images": {
+      "portrait": "actors/MOB-022/portrait.webp",
+      "profile": "actors/MOB-022/profile.webp",
+      "full": "actors/MOB-022/full.webp"
+    }
+  },
+  {
+    "id": "MOB-023",
+    "source_no": 23,
+    "name_ja": "ジョー・シュモー",
+    "original_name": "Joe Schmoe",
+    "region": "アメリカ",
+    "gender_note": "男性",
+    "category": "各国の一般人",
+    "source_note": "その辺にいる普通の冴えないおじさん・一般人",
+    "images": {
+      "portrait": "actors/MOB-023/portrait.webp",
+      "profile": "actors/MOB-023/profile.webp",
+      "full": "actors/MOB-023/full.webp"
+    }
+  },
+  {
+    "id": "MOB-024",
+    "source_no": 24,
+    "name_ja": "ジョー・ブロッグス",
+    "original_name": "Joe Bloggs",
+    "region": "イギリス・オーストラリア",
+    "gender_note": "男性",
+    "category": "各国の一般人",
+    "source_note": "英連邦圏でありふれた一般市民の代名詞",
+    "images": {
+      "portrait": "actors/MOB-024/portrait.webp",
+      "profile": "actors/MOB-024/profile.webp",
+      "full": "actors/MOB-024/full.webp"
+    }
+  },
+  {
+    "id": "MOB-025",
+    "source_no": 25,
+    "name_ja": "トム",
+    "original_name": "Tom",
+    "region": "英語圏",
+    "gender_note": "男性",
+    "category": "各国の一般人",
+    "source_note": "「トム、ディック、アンド・ハリー」（誰彼構わず・名もなき人々）の1人目",
+    "images": {
+      "portrait": "actors/MOB-025/portrait.webp",
+      "profile": "actors/MOB-025/profile.webp",
+      "full": "actors/MOB-025/full.webp"
+    }
+  },
+  {
+    "id": "MOB-026",
+    "source_no": 26,
+    "name_ja": "ディック",
+    "original_name": "Dick",
+    "region": "英語圏",
+    "gender_note": "男性",
+    "category": "各国の一般人",
+    "source_note": "「トム、ディック、アンド・ハリー」の2人目",
+    "images": {
+      "portrait": "actors/MOB-026/portrait.webp",
+      "profile": "actors/MOB-026/profile.webp",
+      "full": "actors/MOB-026/full.webp"
+    }
+  },
+  {
+    "id": "MOB-027",
+    "source_no": 27,
+    "name_ja": "ハリー",
+    "original_name": "Harry",
+    "region": "英語圏",
+    "gender_note": "男性",
+    "category": "各国の一般人",
+    "source_note": "「トム、ディック、アンド・ハリー」の3人目",
+    "images": {
+      "portrait": "actors/MOB-027/portrait.webp",
+      "profile": "actors/MOB-027/profile.webp",
+      "full": "actors/MOB-027/full.webp"
+    }
+  },
+  {
+    "id": "MOB-028",
+    "source_no": 28,
+    "name_ja": "ジャン・デュポン",
+    "original_name": "Jean Dupont",
+    "region": "フランス",
+    "gender_note": "男性",
+    "category": "各国の一般人",
+    "source_note": "フランスの書類見本の定番名",
+    "images": {
+      "portrait": "actors/MOB-028/portrait.webp",
+      "profile": "actors/MOB-028/profile.webp",
+      "full": "actors/MOB-028/full.webp"
+    }
+  },
+  {
+    "id": "MOB-029",
+    "source_no": 29,
+    "name_ja": "ムッシュ・トゥ・ル・モンド",
+    "original_name": "Monsieur Tout-le-Monde",
+    "region": "フランス",
+    "gender_note": "男性",
+    "category": "各国の一般人",
+    "source_note": "直訳で「みんなさん」。世間一般のフランス人男性",
+    "images": {
+      "portrait": "actors/MOB-029/portrait.webp",
+      "profile": "actors/MOB-029/profile.webp",
+      "full": "actors/MOB-029/full.webp"
+    }
+  },
+  {
+    "id": "MOB-030",
+    "source_no": 30,
+    "name_ja": "マックス・ムスターマン",
+    "original_name": "Max Mustermann",
+    "region": "ドイツ",
+    "gender_note": "男性",
+    "category": "各国の一般人",
+    "source_note": "ドイツの記入例定番（「見本男さん」の意）",
+    "images": {
+      "portrait": "actors/MOB-030/portrait.webp",
+      "profile": "actors/MOB-030/profile.webp",
+      "full": "actors/MOB-030/full.webp"
+    }
+  },
+  {
+    "id": "MOB-031",
+    "source_no": 31,
+    "name_ja": "エリカ・ムスターマン",
+    "original_name": "Erika Mustermann",
+    "region": "ドイツ",
+    "gender_note": "女性",
+    "category": "各国の一般人",
+    "source_note": "マックスと対になるドイツの女性記入例定番",
+    "images": {
+      "portrait": "actors/MOB-031/portrait.webp",
+      "profile": "actors/MOB-031/profile.webp",
+      "full": "actors/MOB-031/full.webp"
+    }
+  },
+  {
+    "id": "MOB-032",
+    "source_no": 32,
+    "name_ja": "オットー・ノルマールフェアブラウヒャー",
+    "original_name": "Otto Normalverbraucher",
+    "region": "ドイツ",
+    "gender_note": "男性",
+    "category": "各国の一般人",
+    "source_note": "直訳で「普通の消費者さん」。平均的市民像",
+    "images": {
+      "portrait": "actors/MOB-032/portrait.webp",
+      "profile": "actors/MOB-032/profile.webp",
+      "full": "actors/MOB-032/full.webp"
+    }
+  },
+  {
+    "id": "MOB-033",
+    "source_no": 33,
+    "name_ja": "リーシェン・ミュラー",
+    "original_name": "Lieschen Müller",
+    "region": "ドイツ",
+    "gender_note": "女性",
+    "category": "各国の一般人",
+    "source_note": "世間一般の素朴な女性の象徴",
+    "images": {
+      "portrait": "actors/MOB-033/portrait.webp",
+      "profile": "actors/MOB-033/profile.webp",
+      "full": "actors/MOB-033/full.webp"
+    }
+  },
+  {
+    "id": "MOB-034",
+    "source_no": 34,
+    "name_ja": "マリオ・ロッシ",
+    "original_name": "Mario Rossi",
+    "region": "イタリア",
+    "gender_note": "男性",
+    "category": "各国の一般人",
+    "source_note": "イタリアの山田太郎枠・記入例の定番",
+    "images": {
+      "portrait": "actors/MOB-034/portrait.webp",
+      "profile": "actors/MOB-034/profile.webp",
+      "full": "actors/MOB-034/full.webp"
+    }
+  },
+  {
+    "id": "MOB-035",
+    "source_no": 35,
+    "name_ja": "ティツィオ",
+    "original_name": "Tizio",
+    "region": "イタリア",
+    "gender_note": "男性",
+    "category": "各国の一般人",
+    "source_note": "ローマ法由来の「Aさん（甲）」（ティツィオ、カイオ、センプロニオ）",
+    "images": {
+      "portrait": "actors/MOB-035/portrait.webp",
+      "profile": "actors/MOB-035/profile.webp",
+      "full": "actors/MOB-035/full.webp"
+    }
+  },
+  {
+    "id": "MOB-036",
+    "source_no": 36,
+    "name_ja": "カイオ",
+    "original_name": "Caio",
+    "region": "イタリア",
+    "gender_note": "男性",
+    "category": "各国の一般人",
+    "source_note": "ローマ法由来の「Bさん（乙）」",
+    "images": {
+      "portrait": "actors/MOB-036/portrait.webp",
+      "profile": "actors/MOB-036/profile.webp",
+      "full": "actors/MOB-036/full.webp"
+    }
+  },
+  {
+    "id": "MOB-037",
+    "source_no": 37,
+    "name_ja": "センプロニオ",
+    "original_name": "Sempronio",
+    "region": "イタリア",
+    "gender_note": "男性",
+    "category": "各国の一般人",
+    "source_note": "ローマ法由来の「Cさん（丙）」",
+    "images": {
+      "portrait": "actors/MOB-037/portrait.webp",
+      "profile": "actors/MOB-037/profile.webp",
+      "full": "actors/MOB-037/full.webp"
+    }
+  },
+  {
+    "id": "MOB-038",
+    "source_no": 38,
+    "name_ja": "フアン・ペレス",
+    "original_name": "Juan Pérez",
+    "region": "スペイン語圏",
+    "gender_note": "男性",
+    "category": "各国の一般人",
+    "source_note": "スペイン・中南米でのありふれた男性名の代表",
+    "images": {
+      "portrait": "actors/MOB-038/portrait.webp",
+      "profile": "actors/MOB-038/profile.webp",
+      "full": "actors/MOB-038/full.webp"
+    }
+  },
+  {
+    "id": "MOB-039",
+    "source_no": 39,
+    "name_ja": "フラノ",
+    "original_name": "Fulano",
+    "region": "スペイン語圏",
+    "gender_note": "男性",
+    "category": "各国の一般人",
+    "source_note": "「誰それ」を並べる定番4人組の1人目（アラビア語由来）",
+    "images": {
+      "portrait": "actors/MOB-039/portrait.webp",
+      "profile": "actors/MOB-039/profile.webp",
+      "full": "actors/MOB-039/full.webp"
+    }
+  },
+  {
+    "id": "MOB-040",
+    "source_no": 40,
+    "name_ja": "メンガノ",
+    "original_name": "Mengano",
+    "region": "スペイン語圏",
+    "gender_note": "男性",
+    "category": "各国の一般人",
+    "source_note": "「誰それ」4人組の2人目",
+    "images": {
+      "portrait": "actors/MOB-040/portrait.webp",
+      "profile": "actors/MOB-040/profile.webp",
+      "full": "actors/MOB-040/full.webp"
+    }
+  },
+  {
+    "id": "MOB-041",
+    "source_no": 41,
+    "name_ja": "スタノ",
+    "original_name": "Zutano",
+    "region": "スペイン語圏",
+    "gender_note": "男性",
+    "category": "各国の一般人",
+    "source_note": "「誰それ」4人組の3人目",
+    "images": {
+      "portrait": "actors/MOB-041/portrait.webp",
+      "profile": "actors/MOB-041/profile.webp",
+      "full": "actors/MOB-041/full.webp"
+    }
+  },
+  {
+    "id": "MOB-042",
+    "source_no": 42,
+    "name_ja": "ペレンガノ",
+    "original_name": "Perengano",
+    "region": "スペイン語圏",
+    "gender_note": "男性",
+    "category": "各国の一般人",
+    "source_note": "「誰それ」4人組の4人目",
+    "images": {
+      "portrait": "actors/MOB-042/portrait.webp",
+      "profile": "actors/MOB-042/profile.webp",
+      "full": "actors/MOB-042/full.webp"
+    }
+  },
+  {
+    "id": "MOB-043",
+    "source_no": 43,
+    "name_ja": "ヤン・モダール",
+    "original_name": "Jan Modaal",
+    "region": "オランダ",
+    "gender_note": "男性",
+    "category": "各国の一般人",
+    "source_note": "平均的な所得を持つオランダの一般市民像",
+    "images": {
+      "portrait": "actors/MOB-043/portrait.webp",
+      "profile": "actors/MOB-043/profile.webp",
+      "full": "actors/MOB-043/full.webp"
+    }
+  },
+  {
+    "id": "MOB-044",
+    "source_no": 44,
+    "name_ja": "メーデルスヴェンソン",
+    "original_name": "Medelsvensson",
+    "region": "スウェーデン",
+    "gender_note": "男性（または性別不詳）",
+    "category": "各国の一般人",
+    "source_note": "「平均＋よくある姓」で普通の国民像",
+    "images": {
+      "portrait": "actors/MOB-044/portrait.webp",
+      "profile": "actors/MOB-044/profile.webp",
+      "full": "actors/MOB-044/full.webp"
+    }
+  },
+  {
+    "id": "MOB-045",
+    "source_no": 45,
+    "name_ja": "オラ・ノルドマン",
+    "original_name": "Ola Nordmann",
+    "region": "ノルウェー",
+    "gender_note": "男性",
+    "category": "各国の一般人",
+    "source_note": "書類の記入例（ノルウェー人男性の象徴）",
+    "images": {
+      "portrait": "actors/MOB-045/portrait.webp",
+      "profile": "actors/MOB-045/profile.webp",
+      "full": "actors/MOB-045/full.webp"
+    }
+  },
+  {
+    "id": "MOB-046",
+    "source_no": 46,
+    "name_ja": "カリ・ノルドマン",
+    "original_name": "Kari Nordmann",
+    "region": "ノルウェー",
+    "gender_note": "女性",
+    "category": "各国の一般人",
+    "source_note": "オラと対になるノルウェー人女性の象徴",
+    "images": {
+      "portrait": "actors/MOB-046/portrait.webp",
+      "profile": "actors/MOB-046/profile.webp",
+      "full": "actors/MOB-046/full.webp"
+    }
+  },
+  {
+    "id": "MOB-047",
+    "source_no": 47,
+    "name_ja": "マッティ・メイカライネン",
+    "original_name": "Matti Meikäläinen",
+    "region": "フィンランド",
+    "gender_note": "男性",
+    "category": "各国の一般人",
+    "source_note": "「我々のような普通の人間」を意味する男性定番名",
+    "images": {
+      "portrait": "actors/MOB-047/portrait.webp",
+      "profile": "actors/MOB-047/profile.webp",
+      "full": "actors/MOB-047/full.webp"
+    }
+  },
+  {
+    "id": "MOB-048",
+    "source_no": 48,
+    "name_ja": "マイヤ・メイカライネン",
+    "original_name": "Maija Meikäläinen",
+    "region": "フィンランド",
+    "gender_note": "女性",
+    "category": "各国の一般人",
+    "source_note": "マッティと対になる女性定番名",
+    "images": {
+      "portrait": "actors/MOB-048/portrait.webp",
+      "profile": "actors/MOB-048/profile.webp",
+      "full": "actors/MOB-048/full.webp"
+    }
+  },
+  {
+    "id": "MOB-049",
+    "source_no": 49,
+    "name_ja": "ヤン・コヴァルスキ",
+    "original_name": "Jan Kowalski",
+    "region": "ポーランド",
+    "gender_note": "男性",
+    "category": "各国の一般人",
+    "source_note": "ポーランドの記入例・サンプルの定番男性名",
+    "images": {
+      "portrait": "actors/MOB-049/portrait.webp",
+      "profile": "actors/MOB-049/profile.webp",
+      "full": "actors/MOB-049/full.webp"
+    }
+  },
+  {
+    "id": "MOB-050",
+    "source_no": 50,
+    "name_ja": "ヤン・ノヴァーク",
+    "original_name": "Jan Novák",
+    "region": "チェコ",
+    "gender_note": "男性",
+    "category": "各国の一般人",
+    "source_note": "チェコの国民的な記入例の定番男性名",
+    "images": {
+      "portrait": "actors/MOB-050/portrait.webp",
+      "profile": "actors/MOB-050/profile.webp",
+      "full": "actors/MOB-050/full.webp"
+    }
+  },
+  {
+    "id": "MOB-051",
+    "source_no": 51,
+    "name_ja": "イワン・イワノヴィチ・イワノフ",
+    "original_name": "Ivan Ivanovich Ivanov",
+    "region": "ロシア",
+    "gender_note": "男性",
+    "category": "各国の一般人",
+    "source_note": "ロシアでありふれた名前の代表",
+    "images": {
+      "portrait": "actors/MOB-051/portrait.webp",
+      "profile": "actors/MOB-051/profile.webp",
+      "full": "actors/MOB-051/full.webp"
+    }
+  },
+  {
+    "id": "MOB-052",
+    "source_no": 52,
+    "name_ja": "ヴァーシャ・ププキン",
+    "original_name": "Vasya Pupkin",
+    "region": "ロシア",
+    "gender_note": "男性",
+    "category": "各国の一般人",
+    "source_note": "ネット・IT界隈での「どこにでもいるサンプル人物」",
+    "images": {
+      "portrait": "actors/MOB-052/portrait.webp",
+      "profile": "actors/MOB-052/profile.webp",
+      "full": "actors/MOB-052/full.webp"
+    }
+  },
+  {
+    "id": "MOB-053",
+    "source_no": 53,
+    "name_ja": "フアン・デ・ラ・クルス",
+    "original_name": "Juan de la Cruz",
+    "region": "フィリピン",
+    "gender_note": "男性",
+    "category": "各国の一般人",
+    "source_note": "平均的なフィリピン国民を象徴する定番名",
+    "images": {
+      "portrait": "actors/MOB-053/portrait.webp",
+      "profile": "actors/MOB-053/profile.webp",
+      "full": "actors/MOB-053/full.webp"
+    }
+  },
+  {
+    "id": "MOB-054",
+    "source_no": 54,
+    "name_ja": "ホン・ギルドン（洪吉童）",
+    "original_name": "홍길동 (Hong Gildong)",
+    "region": "韓国",
+    "gender_note": "男性",
+    "category": "各国の一般人",
+    "source_note": "役所や銀行の書類記入例の定番（古典の義賊が由来）",
+    "images": {
+      "portrait": "actors/MOB-054/portrait.webp",
+      "profile": "actors/MOB-054/profile.webp",
+      "full": "actors/MOB-054/full.webp"
+    }
+  },
+  {
+    "id": "MOB-055",
+    "source_no": 55,
+    "name_ja": "キム・チョルス（金哲洙）",
+    "original_name": "김철수 (Kim Cheol-su)",
+    "region": "韓国",
+    "gender_note": "男性",
+    "category": "各国の一般人",
+    "source_note": "教科書の例文などでよく登場する定番の男性名",
+    "images": {
+      "portrait": "actors/MOB-055/portrait.webp",
+      "profile": "actors/MOB-055/profile.webp",
+      "full": "actors/MOB-055/full.webp"
+    }
+  },
+  {
+    "id": "MOB-056",
+    "source_no": 56,
+    "name_ja": "張三",
+    "original_name": "张三 (Zhang San)",
+    "region": "中国",
+    "gender_note": "男性",
+    "category": "各国の一般人",
+    "source_note": "「張三李四」の1人目。ありふれた姓＋三男を意味する仮名",
+    "images": {
+      "portrait": "actors/MOB-056/portrait.webp",
+      "profile": "actors/MOB-056/profile.webp",
+      "full": "actors/MOB-056/full.webp"
+    }
+  },
+  {
+    "id": "MOB-057",
+    "source_no": 57,
+    "name_ja": "李四",
+    "original_name": "李四 (Li Si)",
+    "region": "中国",
+    "gender_note": "男性",
+    "category": "各国の一般人",
+    "source_note": "「張三李四」の2人目。ありふれた姓＋四男を意味する仮名",
+    "images": {
+      "portrait": "actors/MOB-057/portrait.webp",
+      "profile": "actors/MOB-057/profile.webp",
+      "full": "actors/MOB-057/full.webp"
+    }
+  },
+  {
+    "id": "MOB-058",
+    "source_no": 58,
+    "name_ja": "フルアーヌ",
+    "original_name": "فلان (Fulān)",
+    "region": "アラビア語圏",
+    "gender_note": "男性",
+    "category": "各国の一般人",
+    "source_note": "「某（なにがし）」「誰それ」を指す人物",
+    "images": {
+      "portrait": "actors/MOB-058/portrait.webp",
+      "profile": "actors/MOB-058/profile.webp",
+      "full": "actors/MOB-058/full.webp"
+    }
+  },
+  {
+    "id": "MOB-059",
+    "source_no": 59,
+    "name_ja": "プロニ・アルモニ",
+    "original_name": "פלוני אלמוני (Ploni Almoni)",
+    "region": "イスラエル",
+    "gender_note": "男性",
+    "category": "各国の一般人",
+    "source_note": "旧約聖書由来の「名無しの誰それ」",
+    "images": {
+      "portrait": "actors/MOB-059/portrait.webp",
+      "profile": "actors/MOB-059/profile.webp",
+      "full": "actors/MOB-059/full.webp"
+    }
+  },
+  {
+    "id": "MOB-060",
+    "source_no": 60,
+    "name_ja": "イスラエル・イスラエリ",
+    "original_name": "ישראל ישראלי (Israel Israeli)",
+    "region": "イスラエル",
+    "gender_note": "男性",
+    "category": "各国の一般人",
+    "source_note": "イスラエルの公的書類の見本名",
+    "images": {
+      "portrait": "actors/MOB-060/portrait.webp",
+      "profile": "actors/MOB-060/profile.webp",
+      "full": "actors/MOB-060/full.webp"
+    }
+  },
+  {
+    "id": "MOB-061",
+    "source_no": 61,
+    "name_ja": "アラン・スミシー",
+    "original_name": "Alan Smithee",
+    "region": "アメリカ",
+    "gender_note": "男性",
+    "category": "エンタメ・出版・学術",
+    "source_note": "映画監督がクレジットから名前を外す際に使った架空監督名",
+    "images": {
+      "portrait": "actors/MOB-061/portrait.webp",
+      "profile": "actors/MOB-061/profile.webp",
+      "full": "actors/MOB-061/full.webp"
+    }
+  },
+  {
+    "id": "MOB-062",
+    "source_no": 62,
+    "name_ja": "トーマス・リー",
+    "original_name": "Thomas Lee",
+    "region": "アメリカ",
+    "gender_note": "男性",
+    "category": "エンタメ・出版・学術",
+    "source_note": "アラン・スミシー廃止後に使われた架空映画監督名",
+    "images": {
+      "portrait": "actors/MOB-062/portrait.webp",
+      "profile": "actors/MOB-062/profile.webp",
+      "full": "actors/MOB-062/full.webp"
+    }
+  },
+  {
+    "id": "MOB-063",
+    "source_no": 63,
+    "name_ja": "ジョージ・スパルヴィン",
+    "original_name": "George Spelvin",
+    "region": "アメリカ",
+    "gender_note": "男性",
+    "category": "エンタメ・出版・学術",
+    "source_note": "演劇界で一人二役や匿名出演の際に使われる架空俳優名",
+    "images": {
+      "portrait": "actors/MOB-063/portrait.webp",
+      "profile": "actors/MOB-063/profile.webp",
+      "full": "actors/MOB-063/full.webp"
+    }
+  },
+  {
+    "id": "MOB-064",
+    "source_no": 64,
+    "name_ja": "ウォルター・プリンジ",
+    "original_name": "Walter Plinge",
+    "region": "イギリス",
+    "gender_note": "男性",
+    "category": "エンタメ・出版・学術",
+    "source_note": "イギリス演劇界で使われる架空俳優名",
+    "images": {
+      "portrait": "actors/MOB-064/portrait.webp",
+      "profile": "actors/MOB-064/profile.webp",
+      "full": "actors/MOB-064/full.webp"
+    }
+  },
+  {
+    "id": "MOB-065",
+    "source_no": 65,
+    "name_ja": "デイヴィッド・アグニュー",
+    "original_name": "David Agnew",
+    "region": "イギリス",
+    "gender_note": "男性",
+    "category": "エンタメ・出版・学術",
+    "source_note": "1970年代の英BBCドラマで使われた架空脚本家名",
+    "images": {
+      "portrait": "actors/MOB-065/portrait.webp",
+      "profile": "actors/MOB-065/profile.webp",
+      "full": "actors/MOB-065/full.webp"
+    }
+  },
+  {
+    "id": "MOB-066",
+    "source_no": 66,
+    "name_ja": "矢立肇",
+    "original_name": "Yatate Hajime",
+    "region": "日本",
+    "gender_note": "男性名義",
+    "category": "エンタメ・出版・学術",
+    "source_note": "サンライズ企画部の共同ペンネーム（ロボットアニメ等の原案）",
+    "images": {
+      "portrait": "actors/MOB-066/portrait.webp",
+      "profile": "actors/MOB-066/profile.webp",
+      "full": "actors/MOB-066/full.webp"
+    }
+  },
+  {
+    "id": "MOB-067",
+    "source_no": 67,
+    "name_ja": "八手三郎",
+    "original_name": "Yatsude Saburo",
+    "region": "日本",
+    "gender_note": "男性名義",
+    "category": "エンタメ・出版・学術",
+    "source_note": "東映特撮プロデューサー陣の共同ペンネーム（戦隊シリーズ等）",
+    "images": {
+      "portrait": "actors/MOB-067/portrait.webp",
+      "profile": "actors/MOB-067/profile.webp",
+      "full": "actors/MOB-067/full.webp"
+    }
+  },
+  {
+    "id": "MOB-068",
+    "source_no": 68,
+    "name_ja": "東堂いづみ",
+    "original_name": "Todo Izumi",
+    "region": "日本",
+    "gender_note": "女性名義",
+    "category": "エンタメ・出版・学術",
+    "source_note": "東映アニメーションの共同ペンネーム（プリキュア等）",
+    "images": {
+      "portrait": "actors/MOB-068/portrait.webp",
+      "profile": "actors/MOB-068/profile.webp",
+      "full": "actors/MOB-068/full.webp"
+    }
+  },
+  {
+    "id": "MOB-069",
+    "source_no": 69,
+    "name_ja": "葉村彰子",
+    "original_name": "Hamura Shoko",
+    "region": "日本",
+    "gender_note": "女性名義",
+    "category": "エンタメ・出版・学術",
+    "source_note": "テレビ時代劇（水戸黄門等）の脚本チーム共同ペンネーム",
+    "images": {
+      "portrait": "actors/MOB-069/portrait.webp",
+      "profile": "actors/MOB-069/profile.webp",
+      "full": "actors/MOB-069/full.webp"
+    }
+  },
+  {
+    "id": "MOB-070",
+    "source_no": 70,
+    "name_ja": "本郷あきよし",
+    "original_name": "Hongo Akiyoshi",
+    "region": "日本",
+    "gender_note": "男性名義",
+    "category": "エンタメ・出版・学術",
+    "source_note": "デジモンシリーズの原案に使われる共同ペンネーム",
+    "images": {
+      "portrait": "actors/MOB-070/portrait.webp",
+      "profile": "actors/MOB-070/profile.webp",
+      "full": "actors/MOB-070/full.webp"
+    }
+  },
+  {
+    "id": "MOB-071",
+    "source_no": 71,
+    "name_ja": "キャロリン・キーン",
+    "original_name": "Carolyn Keene",
+    "region": "アメリカ",
+    "gender_note": "女性名義",
+    "category": "エンタメ・出版・学術",
+    "source_note": "児童ミステリー『ナンシー・ドリュー』の共同ペンネーム",
+    "images": {
+      "portrait": "actors/MOB-071/portrait.webp",
+      "profile": "actors/MOB-071/profile.webp",
+      "full": "actors/MOB-071/full.webp"
+    }
+  },
+  {
+    "id": "MOB-072",
+    "source_no": 72,
+    "name_ja": "フランクリン・W・ディクソン",
+    "original_name": "Franklin W. Dixon",
+    "region": "アメリカ",
+    "gender_note": "男性名義",
+    "category": "エンタメ・出版・学術",
+    "source_note": "児童ミステリー『ハーディ・ボーイズ』の共同ペンネーム",
+    "images": {
+      "portrait": "actors/MOB-072/portrait.webp",
+      "profile": "actors/MOB-072/profile.webp",
+      "full": "actors/MOB-072/full.webp"
+    }
+  },
+  {
+    "id": "MOB-073",
+    "source_no": 73,
+    "name_ja": "ニコラ・ブルバキ",
+    "original_name": "Nicolas Bourbaki",
+    "region": "フランス",
+    "gender_note": "男性",
+    "category": "エンタメ・出版・学術",
+    "source_note": "フランスの若手数学者グループが創り上げた架空の天才数学者",
+    "images": {
+      "portrait": "actors/MOB-073/portrait.webp",
+      "profile": "actors/MOB-073/profile.webp",
+      "full": "actors/MOB-073/full.webp"
+    }
+  },
+  {
+    "id": "MOB-074",
+    "source_no": 74,
+    "name_ja": "アリス",
+    "original_name": "Alice",
+    "region": "英語圏（国際・暗号理論）",
+    "gender_note": "女性",
+    "category": "IT・暗号理論",
+    "source_note": "メッセージの送信者・基本の当事者A",
+    "images": {
+      "portrait": "actors/MOB-074/portrait.webp",
+      "profile": "actors/MOB-074/profile.webp",
+      "full": "actors/MOB-074/full.webp"
+    }
+  },
+  {
+    "id": "MOB-075",
+    "source_no": 75,
+    "name_ja": "ボブ",
+    "original_name": "Bob",
+    "region": "英語圏（国際・暗号理論）",
+    "gender_note": "男性",
+    "category": "IT・暗号理論",
+    "source_note": "メッセージの受信者・基本の当事者B",
+    "images": {
+      "portrait": "actors/MOB-075/portrait.webp",
+      "profile": "actors/MOB-075/profile.webp",
+      "full": "actors/MOB-075/full.webp"
+    }
+  },
+  {
+    "id": "MOB-076",
+    "source_no": 76,
+    "name_ja": "キャロル",
+    "original_name": "Carol",
+    "region": "英語圏（国際・暗号理論）",
+    "gender_note": "女性",
+    "category": "IT・暗号理論",
+    "source_note": "3人目の参加者C（女性版）",
+    "images": {
+      "portrait": "actors/MOB-076/portrait.webp",
+      "profile": "actors/MOB-076/profile.webp",
+      "full": "actors/MOB-076/full.webp"
+    }
+  },
+  {
+    "id": "MOB-077",
+    "source_no": 77,
+    "name_ja": "チャーリー",
+    "original_name": "Charlie",
+    "region": "英語圏（国際・暗号理論）",
+    "gender_note": "男性",
+    "category": "IT・暗号理論",
+    "source_note": "3人目の参加者C（男性版）",
+    "images": {
+      "portrait": "actors/MOB-077/portrait.webp",
+      "profile": "actors/MOB-077/profile.webp",
+      "full": "actors/MOB-077/full.webp"
+    }
+  },
+  {
+    "id": "MOB-078",
+    "source_no": 78,
+    "name_ja": "デイヴ",
+    "original_name": "Dave",
+    "region": "英語圏（国際・暗号理論）",
+    "gender_note": "男性",
+    "category": "IT・暗号理論",
+    "source_note": "4人目の参加者D",
+    "images": {
+      "portrait": "actors/MOB-078/portrait.webp",
+      "profile": "actors/MOB-078/profile.webp",
+      "full": "actors/MOB-078/full.webp"
+    }
+  },
+  {
+    "id": "MOB-079",
+    "source_no": 79,
+    "name_ja": "イヴ",
+    "original_name": "Eve",
+    "region": "英語圏（国際・暗号理論）",
+    "gender_note": "女性",
+    "category": "IT・暗号理論",
+    "source_note": "通信をこっそり盗み聞きする盗聴者（Eavesdropper）",
+    "images": {
+      "portrait": "actors/MOB-079/portrait.webp",
+      "profile": "actors/MOB-079/profile.webp",
+      "full": "actors/MOB-079/full.webp"
+    }
+  },
+  {
+    "id": "MOB-080",
+    "source_no": 80,
+    "name_ja": "マロリー",
+    "original_name": "Mallory",
+    "region": "英語圏（国際・暗号理論）",
+    "gender_note": "女性（または中性）",
+    "category": "IT・暗号理論",
+    "source_note": "通信を改ざんする悪意ある攻撃者（Malicious）",
+    "images": {
+      "portrait": "actors/MOB-080/portrait.webp",
+      "profile": "actors/MOB-080/profile.webp",
+      "full": "actors/MOB-080/full.webp"
+    }
+  },
+  {
+    "id": "MOB-081",
+    "source_no": 81,
+    "name_ja": "トルーディ",
+    "original_name": "Trudy",
+    "region": "英語圏（国際・暗号理論）",
+    "gender_note": "女性",
+    "category": "IT・暗号理論",
+    "source_note": "システムへ侵入する攻撃者（Intruder）",
+    "images": {
+      "portrait": "actors/MOB-081/portrait.webp",
+      "profile": "actors/MOB-081/profile.webp",
+      "full": "actors/MOB-081/full.webp"
+    }
+  },
+  {
+    "id": "MOB-082",
+    "source_no": 82,
+    "name_ja": "オスカー",
+    "original_name": "Oscar",
+    "region": "英語圏（国際・暗号理論）",
+    "gender_note": "男性",
+    "category": "IT・暗号理論",
+    "source_note": "敵対者（Opponent）",
+    "images": {
+      "portrait": "actors/MOB-082/portrait.webp",
+      "profile": "actors/MOB-082/profile.webp",
+      "full": "actors/MOB-082/full.webp"
+    }
+  },
+  {
+    "id": "MOB-083",
+    "source_no": 83,
+    "name_ja": "トレント",
+    "original_name": "Trent",
+    "region": "英語圏（国際・暗号理論）",
+    "gender_note": "男性",
+    "category": "IT・暗号理論",
+    "source_note": "信頼できる第三者・認証局役（Trusted）",
+    "images": {
+      "portrait": "actors/MOB-083/portrait.webp",
+      "profile": "actors/MOB-083/profile.webp",
+      "full": "actors/MOB-083/full.webp"
+    }
+  },
+  {
+    "id": "MOB-084",
+    "source_no": 84,
+    "name_ja": "ペギー",
+    "original_name": "Peggy",
+    "region": "英語圏（国際・暗号理論）",
+    "gender_note": "女性",
+    "category": "IT・暗号理論",
+    "source_note": "ゼロ知識証明における証明者（Prover）",
+    "images": {
+      "portrait": "actors/MOB-084/portrait.webp",
+      "profile": "actors/MOB-084/profile.webp",
+      "full": "actors/MOB-084/full.webp"
+    }
+  },
+  {
+    "id": "MOB-085",
+    "source_no": 85,
+    "name_ja": "ヴィクター",
+    "original_name": "Victor",
+    "region": "英語圏（国際・暗号理論）",
+    "gender_note": "男性",
+    "category": "IT・暗号理論",
+    "source_note": "ゼロ知識証明における検証者（Verifier）",
+    "images": {
+      "portrait": "actors/MOB-085/portrait.webp",
+      "profile": "actors/MOB-085/profile.webp",
+      "full": "actors/MOB-085/full.webp"
+    }
+  },
+  {
+    "id": "MOB-086",
+    "source_no": 86,
+    "name_ja": "ウォルター",
+    "original_name": "Walter",
+    "region": "英語圏（国際・暗号理論）",
+    "gender_note": "男性",
+    "category": "IT・暗号理論",
+    "source_note": "監視者・看守役（Warden）",
+    "images": {
+      "portrait": "actors/MOB-086/portrait.webp",
+      "profile": "actors/MOB-086/profile.webp",
+      "full": "actors/MOB-086/full.webp"
+    }
+  },
+  {
+    "id": "MOB-087",
+    "source_no": 87,
+    "name_ja": "シビル",
+    "original_name": "Sybil",
+    "region": "英語圏（国際・暗号理論）",
+    "gender_note": "女性",
+    "category": "IT・暗号理論",
+    "source_note": "大量の偽アカウントで乗っ取る「シビル攻撃」の由来キャラ",
+    "images": {
+      "portrait": "actors/MOB-087/portrait.webp",
+      "profile": "actors/MOB-087/profile.webp",
+      "full": "actors/MOB-087/full.webp"
+    }
+  }
+]
