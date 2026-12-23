@@ -1303,5 +1303,200 @@
       "profile": "actors/MOB-087/profile.webp",
       "full": "actors/MOB-087/full.webp"
     }
+  },
+  {
+    "id": "MOB-088",
+    "source_no": null,
+    "name_ja": "典型的勇者",
+    "original_name": "Typical Hero",
+    "region": "ファンタジー",
+    "gender_note": "男性・青年",
+    "category": "ファンタジー",
+    "source_note": "冒険の始まりやパーティの中心に立つ、赤いマントと軽鎧の定番ヒーロー",
+    "images": {
+      "portrait": "actors/MOB-088/portrait.webp",
+      "profile": "actors/MOB-088/profile.webp",
+      "full": "actors/MOB-088/full.webp"
+    }
+  },
+  {
+    "id": "MOB-089",
+    "source_no": null,
+    "name_ja": "典型的魔法使い",
+    "original_name": "Typical Wizard",
+    "region": "ファンタジー",
+    "gender_note": "男性・老年",
+    "category": "ファンタジー",
+    "source_note": "塔や酒場で助言する、とんがり帽子と長い白髭の老魔法使い",
+    "images": {
+      "portrait": "actors/MOB-089/portrait.webp",
+      "profile": "actors/MOB-089/profile.webp",
+      "full": "actors/MOB-089/full.webp"
+    }
+  },
+  {
+    "id": "MOB-090",
+    "source_no": null,
+    "name_ja": "典型的ドワーフの鍛冶屋",
+    "original_name": "Typical Dwarf Blacksmith",
+    "region": "ファンタジー",
+    "gender_note": "男性・中年",
+    "category": "ファンタジー",
+    "source_note": "武器屋・鍛冶場にいる、編み髭と革エプロンのがっしりした職人",
+    "images": {
+      "portrait": "actors/MOB-090/portrait.webp",
+      "profile": "actors/MOB-090/profile.webp",
+      "full": "actors/MOB-090/full.webp"
+    }
+  },
+  {
+    "id": "MOB-091",
+    "source_no": null,
+    "name_ja": "典型的エルフの弓使い",
+    "original_name": "Typical Elf Archer",
+    "region": "ファンタジー",
+    "gender_note": "女性・青年",
+    "category": "ファンタジー",
+    "source_note": "森の案内役や弓兵として登場する、長い耳と銀髪のエルフ",
+    "images": {
+      "portrait": "actors/MOB-091/portrait.webp",
+      "profile": "actors/MOB-091/profile.webp",
+      "full": "actors/MOB-091/full.webp"
+    }
+  },
+  {
+    "id": "MOB-092",
+    "source_no": null,
+    "name_ja": "典型的インフルエンサー",
+    "original_name": "Typical Influencer",
+    "region": "現代・ネット",
+    "gender_note": "女性・青年",
+    "category": "現代・ネット",
+    "source_note": "SNS映えする華やかな服装で自撮りや配信をする、現代の人気者",
+    "images": {
+      "portrait": "actors/MOB-092/portrait.webp",
+      "profile": "actors/MOB-092/profile.webp",
+      "full": "actors/MOB-092/full.webp"
+    }
+  },
+  {
+    "id": "MOB-093",
+    "source_no": null,
+    "name_ja": "典型的ITスタートアップ開発者",
+    "original_name": "Typical Startup Developer",
+    "region": "現代・ネット",
+    "gender_note": "男性・青年",
+    "category": "現代・ネット",
+    "source_note": "パーカー・丸眼鏡・首かけヘッドホンの、カフェやオフィスで作業する開発者",
+    "images": {
+      "portrait": "actors/MOB-093/portrait.webp",
+      "profile": "actors/MOB-093/profile.webp",
+      "full": "actors/MOB-093/full.webp"
+    }
+  },
+  {
+    "id": "MOB-094",
+    "source_no": null,
+    "name_ja": "典型的ジムトレーナー",
+    "original_name": "Typical Gym Trainer",
+    "region": "現代・ネット",
+    "gender_note": "男性・青年",
+    "category": "現代・ネット",
+    "source_note": "タンクトップに首タオル、鍛え上げた体つきのフィットネス指導者",
+    "images": {
+      "portrait": "actors/MOB-094/portrait.webp",
+      "profile": "actors/MOB-094/profile.webp",
+      "full": "actors/MOB-094/full.webp"
+    }
+  },
+  {
+    "id": "MOB-095",
+    "source_no": null,
+    "name_ja": "典型的ラーメン屋の大将",
+    "original_name": "Typical Ramen Shop Master",
+    "region": "日本の日常",
+    "gender_note": "男性・中年",
+    "category": "日常・仕事",
+    "source_note": "カウンター越しに腕組みで構える、ねじり鉢巻きと黒Tシャツの店主",
+    "images": {
+      "portrait": "actors/MOB-095/portrait.webp",
+      "profile": "actors/MOB-095/profile.webp",
+      "full": "actors/MOB-095/full.webp"
+    }
+  },
+  {
+    "id": "MOB-096",
+    "source_no": null,
+    "name_ja": "典型的ベテラン駅員",
+    "original_name": "Typical Veteran Station Attendant",
+    "region": "日本の日常",
+    "gender_note": "男性・壮年",
+    "category": "日常・仕事",
+    "source_note": "朝の改札・道案内・ホームのアナウンス役に使える、制帽と制服の頼れる駅員",
+    "images": {
+      "portrait": "actors/MOB-096/portrait.webp",
+      "profile": "actors/MOB-096/profile.webp",
+      "full": "actors/MOB-096/full.webp"
+    }
+  },
+  {
+    "id": "MOB-097",
+    "source_no": null,
+    "name_ja": "典型的お節介なおばちゃん",
+    "original_name": "Typical Nosy Neighborhood Auntie",
+    "region": "日本の日常",
+    "gender_note": "女性・年配",
+    "category": "日常・仕事",
+    "source_note": "商店街や団地で噂話や世間話をする、パーマ髪の世話焼きな近所の女性",
+    "images": {
+      "portrait": "actors/MOB-097/portrait.webp",
+      "profile": "actors/MOB-097/profile.webp",
+      "full": "actors/MOB-097/full.webp"
+    }
+  },
+  {
+    "id": "MOB-098",
+    "source_no": null,
+    "name_ja": "典型的生徒会長",
+    "original_name": "Typical Student Council President",
+    "region": "学園",
+    "gender_note": "女性・高校生",
+    "category": "学園・ミステリー・SF",
+    "source_note": "朝礼や生徒会室に立つ、黒髪眼鏡と腕章の凛とした生徒会長",
+    "images": {
+      "portrait": "actors/MOB-098/portrait.webp",
+      "profile": "actors/MOB-098/profile.webp",
+      "full": "actors/MOB-098/full.webp"
+    }
+  },
+  {
+    "id": "MOB-099",
+    "source_no": null,
+    "name_ja": "典型的ベテラン熱血刑事",
+    "original_name": "Typical Veteran Detective",
+    "region": "刑事ドラマ",
+    "gender_note": "男性・中年",
+    "category": "学園・ミステリー・SF",
+    "source_note": "事件現場や取調室に現れる、ヨレたトレンチコートと無精髭の刑事",
+    "images": {
+      "portrait": "actors/MOB-099/portrait.webp",
+      "profile": "actors/MOB-099/profile.webp",
+      "full": "actors/MOB-099/full.webp"
+    }
+  },
+  {
+    "id": "MOB-100",
+    "source_no": null,
+    "name_ja": "典型的マッドサイエンティスト",
+    "original_name": "Typical Mad Scientist",
+    "region": "SF・フィクション",
+    "gender_note": "男性・老年",
+    "category": "学園・ミステリー・SF",
+    "source_note": "研究所で怪しい発明をする、ボサボサ白髪・白衣・額のゴーグルの科学者",
+    "images": {
+      "portrait": "actors/MOB-100/portrait.webp",
+      "profile": "actors/MOB-100/profile.webp",
+      "full": "actors/MOB-100/full.webp"
+    }
   }
 ]
