@@ -1511,5 +1511,101 @@
       "profile": "actors/MOB-100/profile.webp",
       "full": "actors/MOB-100/full.webp"
     }
+  },
+  {
+    "id": "MOB-101",
+    "source_no": null,
+    "name_ja": "ジャック・カーター",
+    "original_name": "Jack Carter",
+    "archetype": "典型的アメリカ人",
+    "region": "アメリカ",
+    "gender_note": "男性・30代",
+    "category": "典型的な各国国民",
+    "source_note": "典型的アメリカ人。想定言語：英語（アメリカ）。多言語の仲間として並ぶ、フランネルシャツとキャップにコーヒーマグを持つ、明るく気さくながっしりした30代男性",
+    "images": {
+      "portrait": "actors/MOB-101/portrait.webp",
+      "profile": "actors/MOB-101/profile.webp",
+      "full": "actors/MOB-101/full.webp"
+    }
+  },
+  {
+    "id": "MOB-102",
+    "source_no": null,
+    "name_ja": "クレール・モロー",
+    "original_name": "Claire Moreau",
+    "archetype": "典型的フランス人",
+    "region": "フランス",
+    "gender_note": "女性・20代後半",
+    "category": "典型的な各国国民",
+    "source_note": "典型的フランス人。想定言語：フランス語。多言語の仲間として並ぶ、ボーダーシャツと赤いスカーフ、ベレー帽とトレンチコート、バゲット入りトートの、少しクールで知的な20代後半の女性",
+    "images": {
+      "portrait": "actors/MOB-102/portrait.webp",
+      "profile": "actors/MOB-102/profile.webp",
+      "full": "actors/MOB-102/full.webp"
+    }
+  },
+  {
+    "id": "MOB-103",
+    "source_no": null,
+    "name_ja": "アーサー・ペンバートン",
+    "original_name": "Arthur Pemberton",
+    "archetype": "典型的イギリス人",
+    "region": "イギリス",
+    "gender_note": "男性・50代",
+    "category": "典型的な各国国民",
+    "source_note": "典型的イギリス人。想定言語：英語（イギリス）。多言語の仲間として並ぶ、ツイードの三つ揃いと丸眼鏡、閉じた長傘の、落ち着いた英国紳士風の50代男性",
+    "images": {
+      "portrait": "actors/MOB-103/portrait.webp",
+      "profile": "actors/MOB-103/profile.webp",
+      "full": "actors/MOB-103/full.webp"
+    }
+  },
+  {
+    "id": "MOB-104",
+    "source_no": null,
+    "name_ja": "ソフィア・コンティ",
+    "original_name": "Sofia Conti",
+    "archetype": "典型的イタリア人",
+    "region": "イタリア",
+    "gender_note": "女性・40代",
+    "category": "典型的な各国国民",
+    "source_note": "典型的イタリア人。想定言語：イタリア語。多言語の仲間として並ぶ、リネンブラウスと鮮やかなスカーフ、エプロン風ベストで手振りを交えて話しそうな、陽気で表情豊かな40代女性",
+    "images": {
+      "portrait": "actors/MOB-104/portrait.webp",
+      "profile": "actors/MOB-104/profile.webp",
+      "full": "actors/MOB-104/full.webp"
+    }
+  },
+  {
+    "id": "MOB-105",
+    "source_no": null,
+    "name_ja": "マテオ・バルガス",
+    "original_name": "Mateo Vargas",
+    "archetype": "典型的メキシコ人",
+    "region": "メキシコ",
+    "gender_note": "男性・30〜40代",
+    "category": "典型的な各国国民",
+    "source_note": "典型的メキシコ人。想定言語：スペイン語（メキシコ）。多言語の仲間として並ぶ、刺繍入りグアヤベラシャツと上品な織物ストール、整えた口ひげの、温厚で頼れる兄貴肌の30〜40代男性",
+    "images": {
+      "portrait": "actors/MOB-105/portrait.webp",
+      "profile": "actors/MOB-105/profile.webp",
+      "full": "actors/MOB-105/full.webp"
+    }
+  },
+  {
+    "id": "MOB-106",
+    "source_no": null,
+    "name_ja": "プリヤ・シャルマ",
+    "original_name": "Priya Sharma",
+    "archetype": "典型的インド人",
+    "region": "インド",
+    "gender_note": "女性・30代",
+    "category": "典型的な各国国民",
+    "source_note": "典型的インド人。想定言語：ヒンディー語（英語併用）。多言語の仲間として並ぶ、ターコイズのクルタとサフラン色の刺繍ドゥパッタ、小さなビンディの、知的で穏やかな30代女性",
+    "images": {
+      "portrait": "actors/MOB-106/portrait.webp",
+      "profile": "actors/MOB-106/profile.webp",
+      "full": "actors/MOB-106/full.webp"
+    }
   }
 ]
