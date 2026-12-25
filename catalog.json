@@ -1607,5 +1607,101 @@
       "profile": "actors/MOB-106/profile.webp",
       "full": "actors/MOB-106/full.webp"
     }
+  },
+  {
+    "id": "MOB-107",
+    "source_no": null,
+    "name_ja": "タリク・マンスール",
+    "original_name": "Tariq Mansour",
+    "archetype": "典型的エジプト人",
+    "region": "エジプト",
+    "gender_note": "男性・40代",
+    "category": "典型的な各国国民",
+    "source_note": "典型的エジプト人。想定言語：アラビア語（エジプト）。多言語の仲間として並ぶ、サンドベージュの立ち襟リネンシャツに紺の刺繍入りベスト、整えた短い髭と温かな笑顔の、人懐っこく頼れる40代男性",
+    "images": {
+      "portrait": "actors/MOB-107/portrait.webp",
+      "profile": "actors/MOB-107/profile.webp",
+      "full": "actors/MOB-107/full.webp"
+    }
+  },
+  {
+    "id": "MOB-108",
+    "source_no": null,
+    "name_ja": "ラファエル・オリヴェイラ",
+    "original_name": "Rafael Oliveira",
+    "archetype": "典型的ブラジル人",
+    "region": "ブラジル",
+    "gender_note": "男性・30代",
+    "category": "典型的な各国国民",
+    "source_note": "典型的ブラジル人。想定言語：ポルトガル語（ブラジル）。多言語の仲間として並ぶ、太陽のように明るい笑顔と浅黒い肌、オリーブグリーンの開襟シャツに白T・デニム・リストバンドの、気さくでエネルギッシュな30代男性",
+    "images": {
+      "portrait": "actors/MOB-108/portrait.webp",
+      "profile": "actors/MOB-108/profile.webp",
+      "full": "actors/MOB-108/full.webp"
+    }
+  },
+  {
+    "id": "MOB-109",
+    "source_no": null,
+    "name_ja": "ケマル・デミル",
+    "original_name": "Kemal Demir",
+    "archetype": "典型的トルコ人",
+    "region": "トルコ",
+    "gender_note": "男性・50代",
+    "category": "典型的な各国国民",
+    "source_note": "典型的トルコ人。想定言語：トルコ語。多言語の仲間として並ぶ、立派な口ひげと穏やかな瞳、エンジ色のカーディガンに白シャツ、チャイグラスが似合う、面倒見が良く気風の良い50代男性",
+    "images": {
+      "portrait": "actors/MOB-109/portrait.webp",
+      "profile": "actors/MOB-109/profile.webp",
+      "full": "actors/MOB-109/full.webp"
+    }
+  },
+  {
+    "id": "MOB-110",
+    "source_no": null,
+    "name_ja": "マニー・スックサワット",
+    "original_name": "Manee Suksawat",
+    "archetype": "典型的タイ人",
+    "region": "タイ",
+    "gender_note": "女性・30代",
+    "category": "典型的な各国国民",
+    "source_note": "典型的タイ人。想定言語：タイ語。多言語の仲間として並ぶ、艶やかな黒髪を低い位置でまとめた上品な佇まい、淡いゴールドのタイシルク風ブラウスに翡翠色の織柄ロングスカートの、穏やかで微笑みが印象的な30代女性",
+    "images": {
+      "portrait": "actors/MOB-110/portrait.webp",
+      "profile": "actors/MOB-110/profile.webp",
+      "full": "actors/MOB-110/full.webp"
+    }
+  },
+  {
+    "id": "MOB-111",
+    "source_no": null,
+    "name_ja": "リン・グエン",
+    "original_name": "Linh Nguyen",
+    "archetype": "典型的ベトナム人",
+    "region": "ベトナム",
+    "gender_note": "女性・20代後半",
+    "category": "典型的な各国国民",
+    "source_note": "典型的ベトナム人。想定言語：ベトナム語。多言語の仲間として並ぶ、さらりとした黒のロングヘアと涼やかな目元、淡い蓮の花色のモダンなアオザイ風チュニックと白のワイドパンツの、凛として親しみやすい20代後半の女性",
+    "images": {
+      "portrait": "actors/MOB-111/portrait.webp",
+      "profile": "actors/MOB-111/profile.webp",
+      "full": "actors/MOB-111/full.webp"
+    }
+  },
+  {
+    "id": "MOB-112",
+    "source_no": null,
+    "name_ja": "アミナ・ベナリ",
+    "original_name": "Amina Benali",
+    "archetype": "典型的モロッコ人",
+    "region": "モロッコ",
+    "gender_note": "女性・30代",
+    "category": "典型的な各国国民",
+    "source_note": "典型的モロッコ人。想定言語：アラビア語（モロッコ）。多言語の仲間として並ぶ、テラコッタ色の軽やかなスカーフと幾何学刺繍の白いチュニック、濃紺パンツの、聡明で芯のある30代女性",
+    "images": {
+      "portrait": "actors/MOB-112/portrait.webp",
+      "profile": "actors/MOB-112/profile.webp",
+      "full": "actors/MOB-112/full.webp"
+    }
   }
 ]
