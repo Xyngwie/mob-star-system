@@ -1703,5 +1703,101 @@
       "profile": "actors/MOB-112/profile.webp",
       "full": "actors/MOB-112/full.webp"
     }
+  },
+  {
+    "id": "MOB-113",
+    "source_no": null,
+    "name_ja": "アデライデ・ロシャ",
+    "original_name": "Adelaide Rocha",
+    "archetype": "典型的ポルトガル人",
+    "region": "ポルトガル",
+    "gender_note": "女性・60代",
+    "category": "典型的な各国国民",
+    "source_note": "典型的ポルトガル人。想定言語：ポルトガル語（ポルトガル）。多言語の仲間として並ぶ、街角の古書店を営み、青灰色のカーディガンにコルク製の斜めがけバッグを合わせた、物静かで思慮深い60代女性",
+    "images": {
+      "portrait": "actors/MOB-113/portrait.webp",
+      "profile": "actors/MOB-113/profile.webp",
+      "full": "actors/MOB-113/full.webp"
+    }
+  },
+  {
+    "id": "MOB-114",
+    "source_no": null,
+    "name_ja": "エイリュル・ソイサル",
+    "original_name": "Eylül Soysal",
+    "archetype": "典型的トルコ人",
+    "region": "トルコ",
+    "gender_note": "女性・20代後半",
+    "category": "典型的な各国国民",
+    "source_note": "典型的トルコ人。想定言語：トルコ語。多言語の仲間として並ぶ、建築設計事務所で働く、深いプラム色のテーラードジャケットとキリム柄のベルトが似合う、自信に満ちて率直な20代後半の女性",
+    "images": {
+      "portrait": "actors/MOB-114/portrait.webp",
+      "profile": "actors/MOB-114/profile.webp",
+      "full": "actors/MOB-114/full.webp"
+    }
+  },
+  {
+    "id": "MOB-115",
+    "source_no": null,
+    "name_ja": "チャノン・ウォングプラサート",
+    "original_name": "Chanon Wongprasert",
+    "archetype": "典型的タイ人",
+    "region": "タイ",
+    "gender_note": "男性・30代",
+    "category": "典型的な各国国民",
+    "source_note": "典型的タイ人。想定言語：タイ語。多言語の仲間として並ぶ、近所の青果店で働く、サンゴ色のポロシャツに藍と白のチェック柄のパーカオマーを肩にかけた、声を上げて笑う陽気で活動的な30代男性",
+    "images": {
+      "portrait": "actors/MOB-115/portrait.webp",
+      "profile": "actors/MOB-115/profile.webp",
+      "full": "actors/MOB-115/full.webp"
+    }
+  },
+  {
+    "id": "MOB-116",
+    "source_no": null,
+    "name_ja": "ブイ・ミン・カン",
+    "original_name": "Bui Minh Khang",
+    "archetype": "典型的ベトナム人",
+    "region": "ベトナム",
+    "gender_note": "男性・50代",
+    "category": "典型的な各国国民",
+    "source_note": "典型的ベトナム人。想定言語：ベトナム語。多言語の仲間として並ぶ、路地の時計修理店で細かな作業を続ける、藍色のアオババ風シャツ姿の、慎重で集中力があり寡黙な50代男性",
+    "images": {
+      "portrait": "actors/MOB-116/portrait.webp",
+      "profile": "actors/MOB-116/profile.webp",
+      "full": "actors/MOB-116/full.webp"
+    }
+  },
+  {
+    "id": "MOB-117",
+    "source_no": null,
+    "name_ja": "松永 佳代子",
+    "original_name": "Kayoko Matsunaga",
+    "archetype": "典型的看護師",
+    "region": "医療・日常",
+    "gender_note": "女性・40代",
+    "category": "医療・研究",
+    "source_note": "典型的看護師。病院の病棟や受付で患者に声をかける、白いナース服に聴診器をかけた、落ち着いていて頼れる40代の看護師",
+    "images": {
+      "portrait": "actors/MOB-117/portrait.webp",
+      "profile": "actors/MOB-117/profile.webp",
+      "full": "actors/MOB-117/full.webp"
+    }
+  },
+  {
+    "id": "MOB-118",
+    "source_no": null,
+    "name_ja": "ナサニエル・オカイ",
+    "original_name": "Nathaniel Okai",
+    "archetype": "典型的宇宙飛行士",
+    "region": "SF・フィクション",
+    "gender_note": "男性・40代",
+    "category": "学園・ミステリー・SF",
+    "source_note": "典型的宇宙飛行士。宇宙船や発射場の場面に登場する、橙色のラインが入った白い宇宙服を着てヘルメットを手に持つ、探究心にあふれた温厚な40代の宇宙飛行士",
+    "images": {
+      "portrait": "actors/MOB-118/portrait.webp",
+      "profile": "actors/MOB-118/profile.webp",
+      "full": "actors/MOB-118/full.webp"
+    }
   }
 ]
