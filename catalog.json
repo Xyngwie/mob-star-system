@@ -1799,5 +1799,101 @@
       "profile": "actors/MOB-118/profile.webp",
       "full": "actors/MOB-118/full.webp"
     }
+  },
+  {
+    "id": "MOB-119",
+    "source_no": null,
+    "name_ja": "ハウケ・シャルラー",
+    "original_name": "Hauke Schaller",
+    "archetype": "典型的ドイツ人",
+    "region": "ドイツ",
+    "gender_note": "男性・30代",
+    "category": "典型的な各国国民",
+    "source_note": "典型的ドイツ人。想定言語：ドイツ語。多言語の仲間として並ぶ、港町の自転車修理工房で働く、青緑の作業シャツに濃緑のウールベストを重ねた、手先が器用で朗らかな30代男性",
+    "images": {
+      "portrait": "actors/MOB-119/portrait.webp",
+      "profile": "actors/MOB-119/profile.webp",
+      "full": "actors/MOB-119/full.webp"
+    }
+  },
+  {
+    "id": "MOB-120",
+    "source_no": null,
+    "name_ja": "シム・ヨンラン",
+    "original_name": "Shim Yeong-ran",
+    "archetype": "典型的韓国人",
+    "region": "韓国",
+    "gender_note": "女性・50代",
+    "category": "典型的な各国国民",
+    "source_note": "典型的韓国人。想定言語：韓国語。多言語の仲間として並ぶ、地域の陶芸工房で作品づくりを教える、灰色がかった翡翠色の現代風チョゴリ姿の、おおらかで面倒見のよい50代女性",
+    "images": {
+      "portrait": "actors/MOB-120/portrait.webp",
+      "profile": "actors/MOB-120/profile.webp",
+      "full": "actors/MOB-120/full.webp"
+    }
+  },
+  {
+    "id": "MOB-121",
+    "source_no": null,
+    "name_ja": "リャン・シュンファ",
+    "original_name": "Liang Shunhua",
+    "archetype": "典型的中国人",
+    "region": "中国",
+    "gender_note": "男性・60代",
+    "category": "典型的な各国国民",
+    "source_note": "典型的中国人。想定言語：中国語。多言語の仲間として並ぶ、街の茶葉店を営む、立ち襟と蛙ボタンが付いた臙脂色の上着を着た、穏やかで包容力のある60代男性",
+    "images": {
+      "portrait": "actors/MOB-121/portrait.webp",
+      "profile": "actors/MOB-121/profile.webp",
+      "full": "actors/MOB-121/full.webp"
+    }
+  },
+  {
+    "id": "MOB-122",
+    "source_no": null,
+    "name_ja": "エルビラ・メルカデル",
+    "original_name": "Elvira Mercader",
+    "archetype": "典型的スペイン人",
+    "region": "スペイン",
+    "gender_note": "女性・20代後半",
+    "category": "典型的な各国国民",
+    "source_note": "典型的スペイン人。想定言語：スペイン語（スペイン）。多言語の仲間として並ぶ、マドリードの出版社で挿絵の編集を担当する、鮮やかなコバルトブルーのブラウスに麻底のエスパドリーユを合わせた、機敏で好奇心旺盛な20代後半の女性",
+    "images": {
+      "portrait": "actors/MOB-122/portrait.webp",
+      "profile": "actors/MOB-122/profile.webp",
+      "full": "actors/MOB-122/full.webp"
+    }
+  },
+  {
+    "id": "MOB-123",
+    "source_no": null,
+    "name_ja": "ガダー・アル＝スライマン",
+    "original_name": "Ghada Al-Sulaiman",
+    "archetype": "典型的サウジアラビア人",
+    "region": "サウジアラビア",
+    "gender_note": "女性・40代",
+    "category": "典型的な各国国民",
+    "source_note": "典型的サウジアラビア人。想定言語：アラビア語（サウジアラビア）。多言語の仲間として並ぶ、砂漠の植生を守る環境研究に携わる、砂色のシャツにサドゥ織りの模様を施した帯を合わせた、自立心が強く観察力に優れた40代女性",
+    "images": {
+      "portrait": "actors/MOB-123/portrait.webp",
+      "profile": "actors/MOB-123/profile.webp",
+      "full": "actors/MOB-123/full.webp"
+    }
+  },
+  {
+    "id": "MOB-124",
+    "source_no": null,
+    "name_ja": "秋山 誠司",
+    "original_name": "Seiji Akiyama",
+    "archetype": "典型的消防士",
+    "region": "日本の日常",
+    "gender_note": "男性・40代",
+    "category": "日常・仕事",
+    "source_note": "典型的消防士。消防署や火災・救助現場の場面に登場する、反射帯の付いた濃紺の防火服を着て赤いヘルメットを手に持つ、勇敢で周囲を安心させる40代の消防士",
+    "images": {
+      "portrait": "actors/MOB-124/portrait.webp",
+      "profile": "actors/MOB-124/profile.webp",
+      "full": "actors/MOB-124/full.webp"
+    }
   }
 ]
